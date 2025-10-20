@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "350065373441",
+    "project_id": "saporidicasa-9db70",
+    "storage_bucket": "saporidicasa-9db70.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:350065373441:android:145c4021fe78ec9510ab00",
+        "android_client_info": {
+          "package_name": "com.example.saporidicasa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAB89BhyjK3KVtTBKVhMBi72uSpxKqDQPs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
